@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #11182c;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Cabin', sans-serif !important;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+.logo {
+    width: 150px;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+
+#cat {
+    margin-top: 20px;
+    border-radius: 10px;
+    height: auto;
+    width: 30%;
+    border: 5px groove rgb(192, 116, 255);
+}
+
+a {
+    color: rgb(177, 83, 255);
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #222b45;
+    padding: 20px;
+    font-family: 'Anta', sans-serif;
+}
